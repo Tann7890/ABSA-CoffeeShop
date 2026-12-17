@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/main.py
+!/config.yaml
+!/requirements.txt
+!/README.md
+!/src/
+!/notebooks/
+__pycache__/
+*.pyc
+*.tmp

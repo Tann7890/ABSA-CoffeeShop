@@ -1,0 +1,139 @@
+kelurahan:
+  - {nama: Arjosari, kecamatan: Blimbing}
+  - {nama: Arjowinangun, kecamatan: Kedungkandang}
+  - {nama: Bakalankrajan, kecamatan: Sukun}
+  - {nama: Balearjosari, kecamatan: Blimbing}
+  - {nama: Bandulan, kecamatan: Sukun}
+  - {nama: Bandungrejosari, kecamatan: Sukun}
+  - {nama: Bareng, kecamatan: Klojen}
+  - {nama: Blimbing, kecamatan: Blimbing}
+  - {nama: Bumiayu, kecamatan: Kedungkandang}
+  - {nama: Bunulrejo, kecamatan: Blimbing}
+  - {nama: Buring, kecamatan: Kedungkandang}
+  - {nama: Cemorokandang, kecamatan: Kedungkandang}
+  - {nama: Ciptomulyo, kecamatan: Sukun}
+  - {nama: Dinoyo, kecamatan: Lowokwaru}
+  - {nama: Gadang, kecamatan: Sukun}
+  - {nama: Gadingasri, kecamatan: Klojen}
+  - {nama: Jatimulyo, kecamatan: Lowokwaru}
+  - {nama: Jodipan, kecamatan: Kedungkandang}
+  - {nama: Karangbesuki, kecamatan: Sukun}
+  - {nama: Kasin, kecamatan: Klojen}
+  - {nama: Kauman, kecamatan: Klojen}
+  - {nama: Kebonsari, kecamatan: Sukun}
+  - {nama: Kedungkandang, kecamatan: Kedungkandang}
+  - {nama: Kesatrian, kecamatan: Blimbing}
+  - {nama: Ketawanggede, kecamatan: Lowokwaru}
+  - {nama: Kiduldalem, kecamatan: Klojen}
+  - {nama: Klojen, kecamatan: Klojen}
+  - {nama: Kotalama, kecamatan: Kedungkandang}
+  - {nama: Lesanpuro, kecamatan: Kedungkandang}
+  - {nama: Lowokwaru, kecamatan: Lowokwaru}
+  - {nama: Madyopuro, kecamatan: Kedungkandang}
+  - {nama: Mergosono, kecamatan: Kedungkandang}
+  - {nama: Merjosari, kecamatan: Lowokwaru}
+  - {nama: Mojolangu, kecamatan: Lowokwaru}
+  - {nama: Mulyorejo, kecamatan: Sukun}
+  - {nama: Oro-Oro Dowo, kecamatan: Klojen}
+  - {nama: Pandanwangi, kecamatan: Blimbing}
+  - {nama: Penanggungan, kecamatan: Klojen}
+  - {nama: Pisangcandi, kecamatan: Sukun}
+  - {nama: Polehan, kecamatan: Blimbing}
+  - {nama: Polowijen, kecamatan: Blimbing}
+  - {nama: Purwantoro, kecamatan: Blimbing}
+  - {nama: Purwodadi, kecamatan: Blimbing}
+  - {nama: Rampal Celaket, kecamatan: Klojen}
+  - {nama: Samaan, kecamatan: Klojen}
+  - {nama: Sawojajar, kecamatan: Kedungkandang}
+  - {nama: Sukoharjo, kecamatan: Klojen}
+  - {nama: Sukun, kecamatan: Sukun}
+  - {nama: Sumbersari, kecamatan: Lowokwaru}
+  - {nama: Tanjungrejo, kecamatan: Sukun}
+  - {nama: Tasikmadu, kecamatan: Lowokwaru}
+  - {nama: Tlogomas, kecamatan: Lowokwaru}
+  - {nama: Tlogowaru, kecamatan: Kedungkandang}
+  - {nama: Tulusrejo, kecamatan: Lowokwaru}
+  - {nama: Tunggulwulung, kecamatan: Lowokwaru}
+  - {nama: Tunjungsekar, kecamatan: Lowokwaru}
+  - {nama: Wonokoyo, kecamatan: Blimbing}
+catatan_kelurahan: "Wikipedia"
+jenis:
+  - coffee shop
+  - kedai kopi
+  - cafe
+kueri_tambahan: []
+batas_hasil_pencarian: 120
+bahasa_ui: id
+zoom_koordinat: 16
+kejenuhan:
+  jendela: 5
+  maks_baru: 1
+ambang_kemiripan_nama: 0.85
+min_ulasan_id: 139
+ambang_proporsi: 0.10
+ambang_sensitivitas: [0.08, 0.12]
+ambang_kappa: 0.60
+maks_hari_ambil: 7
+kata_kunci:
+  kuat: [nugas, ngerjain tugas, tugas, belajar, skripsi, skripsian, dosen, wfc, work from cafe, wfa, wfh, laptop, laptopan, kerja, bekerja, kerjain, laprak, produktif]
+  lemah: [wifi, meja, betah, lama, colokan, stopkontak]
+kata_jenis_kopi:
+  kategori: [kopi, kafe, cafe, coffee, espresso]
+  nama: [kopi, coffee, coffe, cafe, kafe, ngopi, espresso, roast, barista, kopitiam, warkop]
+versi_kata_kunci: v2
+model_deteksi_bahasa: lid.176.bin
+n_sampel_validasi_bahasa: 200
+pemisah_kalimat: [tapi, tetapi, namun, sayangnya, tp, tpi, walaupun, meskipun, padahal]
+kamus_normalisasi: colloquial-indonesian-lexicon.csv
+ukuran_batch_tambahan: 300
+jumlah_anotator: 3
+target_data_latih_acak: 1500
+min_per_kelas_latih: 100
+kelipatan_kandidat_terarah: 2
+kata_penanda_latih:
+  reliability: [pesanan salah, salah pesanan, salah order, orderan salah, salah buat, salah kasih, salah antar, tidak sesuai pesanan, enggak sesuai pesanan, pesanan tidak sesuai, pesanan enggak sesuai, sesuai pesanan, pesanan kurang, lupa pesanan, pesanan lupa, terlupa, kelupaan, struk, tagihan, salah hitung, kembalian, konsisten, estimasi, dijanjikan, tepat waktu, lebih lama dari, langsung diganti, ditukar, refund, uang kembali, kompensasi, komplain, tidak pernah mengecewakan, belum buka, sudah tutup, tidak buka, enggak buka, nota, ditagih, kelebihan bayar, salah input, dobel, harga tidak sesuai, ketukar, kurang satu, enggak datang, tidak datang, pesanan saya, pesanan kami, pesanannya, yang datang, enggak lengkap]
+  empathy: [perhatian, peduli, ingat nama, hafal, ingat pesanan, dihargai, menghargai, diistimewakan, personal, ditawari, minimum order, minimal order, minimal pembelian, minimal beli, batas waktu, dibatasi, diusir, boleh lama, bebas lama, sabar, menenangkan, minta maaf, meminta maaf, diingat, aturan, fleksibel, dilarang, tidak boleh, enggak boleh, ditegur, disuruh pulang, disuruh pindah, kebijakan, disapa, menyapa, disambut, menyambut, sambutan, akrab, pelanggan setia, inisiatif, tanpa diminta, dicarikan, ditawarkan, diingatkan, mengingatkan, memaklumi, pengertian, solusi, tanggung jawab, ganti rugi, mohon maaf, permohonan maaf, mengutamakan, sepenuh hati, tulus, care, hospitality, kepuasan pelanggan, kenyamanan pelanggan]
+  responsiveness: [cepat, lambat, lama nunggu, lama menunggu, menunggu, nunggu, antri, antre, sigap, tanggap, gercep, responsif, fast, slow, dibantu, membantu]
+  assurance: [ramah, sopan, judes, jutek, ketus, paham menu, rekomendasi, aman, terampil, profesional, informatif]
+model:
+  nama: indobenchmark/indobert-base-p1
+  learning_rate: [0.00002, 0.00003, 0.00005]
+  batch: [16, 32]
+  epoch: [2, 3, 4]
+  seed_fase1: 42
+  seed_fase2: [42, 7, 2024]
+  max_token: 512
+ambang_f1: 0.75
+ambang_kurva: 0.02
+min_merek_per_kelompok: 5
+seed: 42
+profil_chrome: .chrome_profile
+jeda_aksi: [2, 4]
+jeda_detail: [4, 8]
+jeda_toko: [10, 20]
+batas_gulir: 200
+batas_gulir_tanpa_tambahan: 5
+jeda_gulir: [1, 2]
+batas_gulir_ulasan: 3000
+teks_terbaru: Terbaru
+teks_lihat_asli: [Lihat asli, Lihat versi asli, See original]
+ukuran_sampel_validasi: 385
+maks_putaran_validasi: 2
+selector:
+  feed: 'div[role="feed"]'
+  hasil_tautan: 'a.hfpxzc'
+  akhir_daftar: 'span.HlvSq'
+  panel_utama: 'div[role="main"]'
+  nama: 'h1.DUwDvf'
+  alamat: 'button[data-item-id="address"]'
+  rating_blok: 'div.F7nice'
+  kategori: 'button.DkEaL'
+  tab_ulasan: 'button[role="tab"][aria-label*="Ulasan"]'
+  tombol_urutkan: 'button[aria-label="Urutkan ulasan"]'
+  menu_urutkan: 'div[role="menuitemradio"]'
+  panel_ulasan: 'div.m6QErb.DxyBCb.kA9KIf.dS8AEf'
+  kartu_ulasan: 'div.jftiEf[data-review-id]'
+  teks_ulasan: 'span.wiI7pd'
+  bintang_ulasan: 'span.kvMYJc'
+  label_waktu: 'span.rsqaWe'
+  tombol_lainnya: 'button.w8nwRe'
